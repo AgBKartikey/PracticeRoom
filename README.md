@@ -2,15 +2,17 @@
 
 # ⚖️ COQP11 Practice Room by Kartikey
 
+## [▶ Open the Practice Room](https://agbkartikey.github.io/COQP11/)
+
+<https://agbkartikey.github.io/COQP11/>
+
 **CUET PG 2027 · General Paper · LL.B. entrance preparation**
 
 ![Topics](https://img.shields.io/badge/Topics-48-6438D6?style=flat-square)
 ![Practice questions](https://img.shields.io/badge/Practice_questions-2%2C825-2156D9?style=flat-square)
 ![Previous papers](https://img.shields.io/badge/PYQs-2023%E2%80%932026-B81770?style=flat-square)
-![Offline support](https://img.shields.io/badge/Offline-ready-006782?style=flat-square)
 
 Practise one topic, revisit a previous paper or take a full 90-minute mock.  
-The entire practice room runs in a single HTML file.
 
 [**Get started**](#get-started) · [**Explore topics**](#topic-library) · [**Compare mocks**](#mock-papers) · [**Back up progress**](#save-your-progress) · [**Credits**](#credits)
 
@@ -22,11 +24,9 @@ Made with ❤️ by [**AgBKartikey**](https://www.instagram.com/agbkartikey/)
 
 ## Get started
 
-1. Download [**index.html**](./index.html) using GitHub’s **Download raw file** button. You can also choose **Code → Download ZIP** and extract the folder.
-2. Open `index.html` in Chrome, Edge or another modern browser. No account, installation or server is required.
-3. Choose **Let’s practise** on the welcome screen, or select **Restore Progress** if you have a backup.
-
-The quizzes, paper images, explanations and timers work offline. External references and Instagram links need an internet connection.
+1. Open the [Practice Room on GitHub Pages](https://agbkartikey.github.io/COQP11/). No sign-in is required.
+2. Choose **Let’s practise** on the welcome screen, or **Restore Progress** to load a saved backup.
+3. Search for a topic, browse **Past papers** or select **Predicted mocks** for a timed test.
 
 > [!TIP]
 > For a quick revision session, search for **Percentages**, attempt ten questions and open **Mistakes**. Retry the ones you missed, then compare your approach with the **Quick method**.
@@ -180,12 +180,12 @@ The practice room saves answers and mock attempts in your browser’s local stor
 | When | What to do |
 | --- | --- |
 | Before closing the practice room | Click **Export Progress** in the header and keep the downloaded JSON file. |
-| Returning in the same browser | Open the same site or local file and resume your set. |
-| Switching devices, browsers or copies | Transfer the JSON file, choose **Restore Progress** and check the counts before confirming. |
-| Clearing browser data or moving the HTML file | Export first. A new location or browser profile may start with empty progress. |
+| Returning in the same browser | Reopen the site in the same browser profile and resume your set. |
+| Switching devices or browsers | Transfer the JSON file, choose **Restore Progress** and check the counts before confirming. |
+| Clearing browser data | Export first so you can restore your answers afterwards. |
 
 > [!WARNING]
-> Restoring a backup replaces progress in the current copy. Keep your JSON backups private and out of the public repository.
+> Restoring a backup replaces progress in the current browser. Keep your JSON backups private and out of the public repository.
 
 ## Credits
 
@@ -202,6 +202,20 @@ Created by [**AgBKartikey**](https://www.instagram.com/agbkartikey/) for fellow 
 The original papers are scored using their supplied answer keys. Some questions include a **Check the wording or key** note where the wording or answer may be disputed. If you spot an issue, please open a GitHub issue with the year or topic, question number, suggested correction and a supporting source.
 
 This is an independent study resource. Credit for the source PDFs does not imply endorsement. Third-party materials belong to their respective rights holders.
+
+## Offline use
+
+![Offline support](https://img.shields.io/badge/Offline-ready-006782?style=flat-square)
+
+The entire practice room runs in a single HTML file.
+
+1. Download [**index.html**](./index.html) using GitHub’s **Download raw file** button. You can also choose **Code → Download ZIP** and extract the folder.
+2. Open `index.html` in Chrome, Edge or another modern browser. No account, installation or server is required.
+3. Choose **Let’s practise** on the welcome screen, or select **Restore Progress** if you have a backup.
+
+The quizzes, paper images, explanations and timers work offline. External references and Instagram links need an internet connection.
+
+**Taking your scores with you?** The hosted site and the downloaded file store progress separately. Choose **Export Progress** on the site, then **Restore Progress** in the downloaded copy and select your JSON backup. Export again before moving or renaming `index.html`, since your browser may treat it as a new copy.
 
 ---
 

@@ -174,4 +174,46 @@ openLegacyLink()
 window.addEventListener('hashchange',openLegacyLink)
 window.addEventListener('pageshow',updateStatus)
 if(!location.hash)document.getElementById('welcome').showModal()
-</script></body></html>
+</script><dialog id="connectionGate" aria-labelledby="connectionTitle" style="width:min(90vw,410px);padding:28px;border:0;border-radius:22px;text-align:center;color:#201c49">
+<h2 id="connectionTitle">Connection required</h2>
+<p id="connectionInfo" style="margin:14px 0 22px">Reconnect to continue. A running mock still follows its original deadline.</p>
+<button id="tryConnection" class="dark">Try again</button>
+<a id="openHosted" href="https://agbkartikey.github.io/COQP11/" hidden>Open Practice Room on GitHub Pages</a>
+</dialog>
+<style>#connectionGate::backdrop{background:#171134ed;backdrop-filter:blur(14px)}</style>
+<script>
+;(()=>{
+ const gate=document.getElementById('connectionGate'),retry=document.getElementById('tryConnection')
+ const hosted=['https:','http:'].includes(location.protocol)
+ gate.addEventListener('cancel',event=>event.preventDefault())
+ function lock(){if(!gate.open)gate.showModal()}
+ if(!hosted){
+  document.getElementById('connectionInfo').textContent='Open the website to choose a paper and start practising.'
+  retry.hidden=true
+  document.getElementById('openHosted').hidden=false
+  lock()
+  return
+ }
+ let checkId=0
+ async function check(){
+  const id=++checkId
+  if(!navigator.onLine){lock();return}
+  const controller=new AbortController()
+  const timeout=setTimeout(()=>controller.abort(),10000)
+  retry.disabled=true
+  try{
+   const response=await fetch('./index.html',{method:'HEAD',cache:'no-store',signal:controller.signal})
+   if(!response.ok)throw Error()
+   if(id===checkId&&navigator.onLine)gate.close()
+  }catch{if(id===checkId)lock()}
+  finally{clearTimeout(timeout);if(id===checkId)retry.disabled=false}
+ }
+ retry.onclick=check
+ window.addEventListener('offline',()=>{checkId++;retry.disabled=false;lock()})
+ window.addEventListener('online',check)
+ window.addEventListener('pageshow',event=>{if(event.persisted)check()})
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)check()})
+ lock();check()
+})()
+</script>
+</body></html>

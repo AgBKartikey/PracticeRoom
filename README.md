@@ -14,6 +14,11 @@
 
 ---
 
+![](images/1.png)
+![](images/2.png)
+
+---
+
 ## Get started
 
 1. Open the [Practice Room](https://agbkartikey.github.io/PracticeRoom/) in your browser. You’ll need an internet connection. No sign-in is required.
